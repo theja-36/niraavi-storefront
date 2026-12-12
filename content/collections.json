@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "hair-care",
+    "title": "Hair care",
+    "description": "Herbal shampoo and hair oil (sample)",
+    "image": {
+      "src": "/img/catalogue/d2b5c4a3-2bfa-4e30-a0cc-3ce932fcb954-v1.webp",
+      "alt": "NIRAAVI hair care: herbal shampoo and hair oil with hibiscus, amla and neem"
+    }
+  },
+  {
+    "slug": "skin-care",
+    "title": "Skin care",
+    "description": "Herbal face wash and body lotion (sample)",
+    "image": {
+      "src": "/img/catalogue/f549df0e-0b6a-4079-95a6-3b2921601409-v1.webp",
+      "alt": "NIRAAVI skin care: face wash and aloe body lotion beside a potted aloe"
+    }
+  }
+]

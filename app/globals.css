@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+/* All colours, fonts and radius come from content/site.json via CSS variables set on <html>. */
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-fg: var(--c-fg);
+  --color-primary: var(--c-primary);
+  --color-on-primary: var(--c-on-primary);
+  --color-accent: var(--c-accent);
+  --color-surface: var(--c-surface);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --font-display: var(--font-display-family), ui-serif, Georgia, serif;
+  --font-sans: var(--font-body-family), ui-sans-serif, system-ui, sans-serif;
+  --radius-brand: var(--r);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    background: var(--c-bg);
+    color: var(--c-fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "kern", "liga";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--c-primary);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  ::selection {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  dialog {
+    color: inherit;
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-x {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--r);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease,
+      transform 0.2s ease;
+    cursor: pointer;
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+  .btn-primary {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+  .btn-primary:not(:disabled):hover {
+    background: color-mix(in oklab, var(--c-primary) 86%, black);
+  }
+  .btn-outline {
+    border: 1px solid var(--c-fg);
+    color: var(--c-fg);
+  }
+  .btn-outline:hover {
+    background: var(--c-fg);
+    color: var(--c-bg);
+  }
+  .btn-light {
+    background: var(--c-on-primary);
+    color: var(--c-primary);
+  }
+  .btn-light:hover {
+    background: color-mix(in oklab, var(--c-on-primary) 88%, black);
+  }
+
+  .link-underline {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    text-decoration-color: color-mix(in oklab, currentColor 40%, transparent);
+    transition: text-decoration-color 0.2s ease;
+  }
+  .link-underline:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .eyebrow {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--c-accent);
+  }
+
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--c-line);
+    border-radius: var(--r);
+    background: var(--c-bg);
+    color: var(--c-fg);
+    font-size: 1rem;
+  }
+  .field:focus-visible {
+    outline: 2px solid var(--c-primary);
+    outline-offset: 0;
+    border-color: transparent;
+  }
+  .field::placeholder {
+    color: var(--c-muted);
+  }
+
+  .prose-store p + p {
+    margin-top: 1em;
+  }
+
+  /* Native <details> accordion */
+  .acc summary {
+    list-style: none;
+    cursor: pointer;
+  }
+  .acc summary::-webkit-details-marker {
+    display: none;
+  }
+  .acc .acc-icon {
+    transition: transform 0.25s ease;
+  }
+  .acc[open] .acc-icon {
+    transform: rotate(45deg);
+  }
+
+  /* Slide-over dialogs */
+  .drawer {
+    margin: 0 0 0 auto;
+    height: 100dvh;
+    max-height: 100dvh;
+    width: min(28rem, 100vw);
+    max-width: 100vw;
+    padding: 0;
+    border: 0;
+    background: var(--c-bg);
+    color: var(--c-fg);
+    box-shadow: -24px 0 60px -30px rgb(0 0 0 / 0.35);
+  }
+  .drawer-left {
+    margin: 0 auto 0 0;
+    box-shadow: 24px 0 60px -30px rgb(0 0 0 / 0.35);
+  }
+  .drawer::backdrop {
+    background: rgb(20 20 18 / 0.45);
+  }
+  .drawer[open] {
+    animation: drawer-in 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .drawer-left[open] {
+    animation-name: drawer-in-left;
+  }
+  .drawer[open]::backdrop {
+    animation: fade-in 0.3s ease;
+  }
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes drawer-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+/* movement only, no fade: text is never drawn half-transparent (contrast checks, and the hero is visible at first paint) */
+@keyframes rise {
+  from {
+    transform: translateY(12px);
+  }
+}
+.animate-rise {
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

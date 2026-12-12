@@ -1,0 +1,83 @@
+{
+  "about": {
+    "title": "Our story",
+    "intro": "SAMPLE TEXT: NIRAAVI is a herbal personal-care brand of Theja's Kingdom. Replace this with the real brand story.",
+    "image": {
+      "src": "/img/catalogue/ad14e13b-7e80-4b60-b5ed-231ccd13047e-v1.webp",
+      "alt": "An illustrated herb garden with hibiscus, potted aloe, neem branches and a basket of amla below green hills"
+    },
+    "sections": [
+      {
+        "paragraphs": [
+          "Herbal care, made simple (SAMPLE)"
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Shop all",
+      "href": "/collections/all"
+    }
+  },
+  "policies": [
+    {
+      "slug": "shipping",
+      "title": "Shipping",
+      "updated": "Draft",
+      "summary": "Shipping",
+      "sections": [
+        {
+          "paragraphs": [
+            "SAMPLE TEXT: shipping zones, rates and delivery times will be added before launch."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "returns",
+      "title": "Returns",
+      "updated": "Draft",
+      "summary": "Returns",
+      "sections": [
+        {
+          "paragraphs": [
+            "SAMPLE TEXT: the return and refund policy will be added before launch."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy",
+      "updated": "Draft",
+      "summary": "Privacy",
+      "sections": [
+        {
+          "paragraphs": [
+            "To be published before launch."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terms",
+      "title": "Terms",
+      "updated": "Draft",
+      "summary": "Terms",
+      "sections": [
+        {
+          "paragraphs": [
+            "To be published before launch."
+          ]
+        }
+      ]
+    }
+  ],
+  "notFound": {
+    "title": "This page has steeped too long",
+    "body": "We could not find the page you were looking for. It may have moved, or the link may be out of date.",
+    "cta": {
+      "label": "Back to the shop",
+      "href": "/collections/all"
+    }
+  }
+}

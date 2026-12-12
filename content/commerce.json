@@ -1,0 +1,21 @@
+{
+  "currency": "INR",
+  "locale": "en-IN",
+  "checkout": {
+    "mode": "tk",
+    "buttonLabel": "Check out",
+    "productUrlTemplate": "",
+    "cartUrlTemplate": "",
+    "note": "Delivery, taxes and payment are confirmed at checkout.",
+    "storeApi": "/api/store/niraavi/",
+    "demoMessage": "Checkout opens Theja's Kingdom's secure checkout."
+  },
+  "shipping": {
+    "freeThreshold": 0,
+    "progressMessage": "You are {amount} away from free delivery",
+    "unlockedMessage": "Your order qualifies for free delivery",
+    "summary": "SAMPLE TEXT: shipping zones, rates and delivery times will be added before launch."
+  },
+  "lowStockThreshold": 5,
+  "taxNote": "Taxes are added at checkout."
+}

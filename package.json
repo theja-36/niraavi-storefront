@@ -1,0 +1,37 @@
+{
+  "name": "tk-kit-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Theja's Kingdom Build Studio starter kit: content-driven ecommerce store (static export).",
+  "scripts": {
+    "fonts": "node scripts/select-fonts.mjs",
+    "predev": "npm run -s fonts",
+    "dev": "next dev",
+    "prebuild": "npm run -s fonts",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "content:check": "node scripts/content-check.ts",
+    "images": "node scripts/generate-images.mjs",
+    "check": "npm run content:check && npm run -s fonts && npm run typecheck && npm run lint && npm run build"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "lucide-react": "1.88.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}
