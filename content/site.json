@@ -1,79 +1,81 @@
 {
-  "demo": false,
-  "demoNote": "Demo store: NIRAAVI products, prices and text are samples. Nothing here is for sale and no orders or messages are taken.",
-  "brand": {
-    "name": "NIRAAVI",
-    "tagline": "Herbal care, made simple (SAMPLE)",
-    "favicon": "/img/catalogue/426c46ed-9cd5-4d1e-8312-e66965cf91e1-v1.png",
-    "colors": {
-      "primary": "#2F6B3F",
-      "primaryForeground": "#f7f3ec",
-      "accent": "#9a4a26",
-      "background": "#f7f3ec",
-      "foreground": "#1f2420",
-      "surface": "#eee7db",
-      "muted": "#5a605a",
-      "border": "#dcd3c4"
-    },
-    "font": "editorial",
-    "radius": "sm",
-    "logo": "/img/catalogue/53c527ab-e1a2-4d1a-aa04-696e0174ce9a-v2.png"
-  },
   "seo": {
-    "title": "NIRAAVI Herbal Hair & Skin Care",
-    "description": "Herbal shampoo, hair oil, face wash and body lotion from NIRAAVI. (Sample listing)",
     "url": "https://store-kit.example.com",
+    "lang": "en-IN",
+    "title": "NIRAAVI Herbal Hair & Skin Care",
     "ogImage": "/img/catalogue/2844aa42-1b1a-426e-aeba-2219c221039d-v1.png",
-    "lang": "en-IN"
+    "description": "Herbal shampoo, hair oil, face wash and body lotion from NIRAAVI. (Sample listing)"
   },
-  "announcement": {
-    "text": "SAMPLE STORE — not open for orders",
-    "href": "/collections/all"
-  },
-  "navigation": [
-    {
-      "label": "Shop all",
-      "href": "/collections/all"
-    },
-    {
-      "label": "Hair care",
-      "href": "/collections/hair-care"
-    },
-    {
-      "label": "Skin care",
-      "href": "/collections/skin-care"
-    },
-    {
-      "label": "Our story",
-      "href": "/about"
-    }
-  ],
+  "demo": false,
   "home": {
     "hero": {
       "slides": [
         {
-          "title": "NIRAAVI — herbal hair and skin care",
+          "cta": {
+            "href": "/collections/all",
+            "label": "Explore the range"
+          },
           "body": "Sample store for review. Products, prices and text are placeholders until the founder confirms them.",
           "image": {
-            "src": "/img/catalogue/27c8de1e-980b-4bd4-8d8a-4337df8bbe46-v1.webp",
-            "alt": "The four NIRAAVI products lined up on a sunlit vanity shelf with a potted aloe and a folded towel"
+            "alt": "The four NIRAAVI products lined up on a sunlit vanity shelf with a potted aloe and a folded towel",
+            "src": "/img/catalogue/27c8de1e-980b-4bd4-8d8a-4337df8bbe46-v1.webp"
           },
-          "cta": {
-            "label": "Shop all",
-            "href": "/collections/all"
-          }
+          "title": "NIRAAVI — herbal hair and skin care"
         },
         {
-          "title": "NIRAAVI — herbal hair and skin care",
+          "cta": {
+            "href": "/collections/all",
+            "label": "Explore the range"
+          },
           "body": "Sample store for review. Products, prices and text are placeholders until the founder confirms them.",
           "image": {
-            "src": "/img/catalogue/d7a9e233-be64-4b42-90c1-9a9e6eeae271-v1.webp",
-            "alt": "NIRAAVI herbal shampoo and hair oil with a wooden comb, hibiscus flowers and a bowl of amla"
+            "alt": "NIRAAVI herbal shampoo and hair oil with a wooden comb, hibiscus flowers and a bowl of amla",
+            "src": "/img/catalogue/d7a9e233-be64-4b42-90c1-9a9e6eeae271-v1.webp"
           },
-          "cta": {
-            "label": "Shop all",
-            "href": "/collections/all"
-          }
+          "title": "NIRAAVI — herbal hair and skin care"
+        }
+      ]
+    },
+    "story": {
+      "cta": {
+        "href": "/about",
+        "label": "Read more"
+      },
+      "body": [
+        "SAMPLE TEXT: NIRAAVI is a herbal personal-care brand of Theja's Kingdom. Replace this with the real brand story."
+      ],
+      "image": {
+        "alt": "An illustrated herb garden with hibiscus, potted aloe, neem branches and a basket of amla below green hills",
+        "src": "/img/catalogue/ad14e13b-7e80-4b60-b5ed-231ccd13047e-v1.webp"
+      },
+      "title": "About NIRAAVI"
+    },
+    "gallery": {
+      "title": "NIRAAVI in pictures",
+      "images": [
+        {
+          "alt": "Hibiscus flowers and leaves laid flat on warm sand",
+          "src": "/img/catalogue/992cc14e-33d2-418d-ab0b-e5e38465b867-v1.webp"
+        },
+        {
+          "alt": "A glass dropper releasing golden oil drops into a ceramic bowl",
+          "src": "/img/catalogue/ff2ec2d0-e543-412f-88b0-782b9bad886a-v1.webp"
+        },
+        {
+          "alt": "Fresh neem sprigs on a soft sage background",
+          "src": "/img/catalogue/bda73c9b-6969-4290-9148-5085093c17c6-v1.webp"
+        },
+        {
+          "alt": "NIRAAVI aloe body lotion and face wash on a wooden tray with a folded towel",
+          "src": "/img/catalogue/825556a6-216c-439f-bce5-0ea2bf21b39c-v1.webp"
+        },
+        {
+          "alt": "A ceramic bowl filled with fresh amla berries, seen from above",
+          "src": "/img/catalogue/2f4af421-baf1-48bb-9f2a-bf58a2fe9e56-v1.webp"
+        },
+        {
+          "alt": "Aloe vera leaves and cut aloe slices showing the clear gel",
+          "src": "/img/catalogue/3f43003c-7c37-435f-9151-c6cbad650f35-v1.webp"
         }
       ]
     },
@@ -83,126 +85,124 @@
         "hair-care",
         "skin-care"
       ]
-    },
-    "story": {
-      "title": "About NIRAAVI",
-      "body": [
-        "SAMPLE TEXT: NIRAAVI is a herbal personal-care brand of Theja's Kingdom. Replace this with the real brand story."
-      ],
-      "image": {
-        "src": "/img/catalogue/ad14e13b-7e80-4b60-b5ed-231ccd13047e-v1.webp",
-        "alt": "An illustrated herb garden with hibiscus, potted aloe, neem branches and a basket of amla below green hills"
-      },
-      "cta": {
-        "label": "Read more",
-        "href": "/about"
-      }
-    },
-    "gallery": {
-      "title": "NIRAAVI in pictures",
-      "images": [
-        {
-          "src": "/img/catalogue/992cc14e-33d2-418d-ab0b-e5e38465b867-v1.webp",
-          "alt": "Hibiscus flowers and leaves laid flat on warm sand"
-        },
-        {
-          "src": "/img/catalogue/ff2ec2d0-e543-412f-88b0-782b9bad886a-v1.webp",
-          "alt": "A glass dropper releasing golden oil drops into a ceramic bowl"
-        },
-        {
-          "src": "/img/catalogue/bda73c9b-6969-4290-9148-5085093c17c6-v1.webp",
-          "alt": "Fresh neem sprigs on a soft sage background"
-        },
-        {
-          "src": "/img/catalogue/825556a6-216c-439f-bce5-0ea2bf21b39c-v1.webp",
-          "alt": "NIRAAVI aloe body lotion and face wash on a wooden tray with a folded towel"
-        },
-        {
-          "src": "/img/catalogue/2f4af421-baf1-48bb-9f2a-bf58a2fe9e56-v1.webp",
-          "alt": "A ceramic bowl filled with fresh amla berries, seen from above"
-        },
-        {
-          "src": "/img/catalogue/3f43003c-7c37-435f-9151-c6cbad650f35-v1.webp",
-          "alt": "Aloe vera leaves and cut aloe slices showing the clear gel"
-        }
-      ]
     }
+  },
+  "brand": {
+    "font": "editorial",
+    "logo": "/img/catalogue/53c527ab-e1a2-4d1a-aa04-696e0174ce9a-v2.png",
+    "name": "NIRAAVI",
+    "colors": {
+      "muted": "#5a605a",
+      "accent": "#9a4a26",
+      "border": "#dcd3c4",
+      "primary": "#2F6B3F",
+      "surface": "#eee7db",
+      "background": "#f7f3ec",
+      "foreground": "#1f2420",
+      "primaryForeground": "#f7f3ec"
+    },
+    "radius": "sm",
+    "favicon": "/img/catalogue/426c46ed-9cd5-4d1e-8312-e66965cf91e1-v1.png",
+    "tagline": "Herbal care, made simple (SAMPLE)"
   },
   "footer": {
     "blurb": "Herbal care, made simple (SAMPLE)",
     "columns": [
       {
-        "title": "Shop",
         "links": [
           {
-            "label": "All products",
-            "href": "/collections/all"
+            "href": "/collections/all",
+            "label": "All products"
           },
           {
-            "label": "Hair care",
-            "href": "/collections/hair-care"
+            "href": "/collections/hair-care",
+            "label": "Hair care"
           },
           {
-            "label": "Skin care",
-            "href": "/collections/skin-care"
+            "href": "/collections/skin-care",
+            "label": "Skin care"
           }
-        ]
+        ],
+        "title": "Shop"
       },
       {
-        "title": "Help",
         "links": [
           {
-            "label": "Contact",
-            "href": "/contact"
+            "href": "/contact",
+            "label": "Contact"
           },
           {
-            "label": "Shipping",
-            "href": "/policies/shipping"
+            "href": "/policies/shipping",
+            "label": "Shipping"
           },
           {
-            "label": "Returns",
-            "href": "/policies/returns"
+            "href": "/policies/returns",
+            "label": "Returns"
           },
           {
-            "label": "Search",
-            "href": "/search"
+            "href": "/search",
+            "label": "Search"
           }
-        ]
+        ],
+        "title": "Help"
       },
       {
-        "title": "Company",
         "links": [
           {
-            "label": "Our story",
-            "href": "/about"
+            "href": "/about",
+            "label": "Our story"
           }
-        ]
+        ],
+        "title": "Company"
       }
     ],
     "copyright": "© 2026 NIRAAVI"
   },
   "contact": {
-    "title": "Get in touch",
-    "intro": "Questions about an order or a product? Write to NIRAAVI.",
     "email": "hello@niraavi.example",
+    "intro": "Questions about an order or a product? Write to NIRAAVI.",
+    "title": "Get in touch",
     "demoMessage": "Please write to us by email."
   },
+  "demoNote": "Demo store: NIRAAVI products, prices and text are samples. Nothing here is for sale and no orders or messages are taken.",
   "legalLinks": [
     {
-      "label": "Shipping",
-      "href": "/policies/shipping"
+      "href": "/policies/shipping",
+      "label": "Shipping"
     },
     {
-      "label": "Returns",
-      "href": "/policies/returns"
+      "href": "/policies/returns",
+      "label": "Returns"
     },
     {
-      "label": "Privacy",
-      "href": "/policies/privacy"
+      "href": "/policies/privacy",
+      "label": "Privacy"
     },
     {
-      "label": "Terms",
-      "href": "/policies/terms"
+      "href": "/policies/terms",
+      "label": "Terms"
     }
-  ]
+  ],
+  "navigation": [
+    {
+      "href": "/collections/all",
+      "label": "Shop all"
+    },
+    {
+      "href": "/collections/hair-care",
+      "label": "Hair care"
+    },
+    {
+      "href": "/collections/skin-care",
+      "label": "Skin care"
+    },
+    {
+      "href": "/about",
+      "label": "Our story"
+    }
+  ],
+  "announcement": {
+    "href": "/collections/all",
+    "text": "SAMPLE STORE — not open for orders"
+  }
 }
